@@ -8,6 +8,16 @@
 
 [English](README.md) | 中文
 
+## 单宿主网页端方案
+
+本插件和另外两个插件都是为同一套用法写的——一台机器只跑一个常开的 DSH 网页端宿主（`dsh web --profile web`），PC 浏览器和手机共用同一批会话。三个包相互独立，可以只装其中一部分。
+
+- [dsh-web-updater](https://github.com/ShawThua/dsh-web-updater) — 在网页端界面里检查、下载、校验并安装 DSH nightly 更新，装完后重启宿主（Windows）。
+- [dsh-draft-persistence](https://github.com/ShawThua/dsh-draft-persistence) — 把未发送的输入框草稿按会话存到宿主，刷新、切会话、重启宿主后都能恢复。
+- **[dsh-reconnect-guard](https://github.com/ShawThua/dsh-reconnect-guard)**（本插件）— 宿主重启后页面因旧 token 回 401 变黑时，把标签页送到已配置的 portal 换一份新 token。
+
+三个插件在一次宿主重启前后怎么配合：[方案总览](https://github.com/ShawThua/dsh-web-updater/blob/main/docs/SETUP.zh-CN.md) · [English](https://github.com/ShawThua/dsh-web-updater/blob/main/docs/SETUP.md)
+
 ## 这套用法的来由
 
 一台机器只跑一个 DSH 宿主（`dsh web --profile web`），PC 上的浏览器和经 Tailscale 进来的手机都开它。
@@ -121,6 +131,8 @@ npm run check  # node --check index.js && node --check client.js
   包括带当前 launch token 的手机链接。
 - [dsh-draft-persistence](https://github.com/ShawThua/dsh-draft-persistence) — 把未发送的输入框草稿存到宿主，
   刷新或宿主重启后恢复。
+
+完整方案总览：[docs/SETUP.zh-CN.md](https://github.com/ShawThua/dsh-web-updater/blob/main/docs/SETUP.zh-CN.md)。
 
 ## 许可证
 

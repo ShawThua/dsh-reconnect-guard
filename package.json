@@ -1,6 +1,6 @@
 {
   "name": "dsh-reconnect-guard",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Detect a dead launch token after the DSH Host restarts (the page answers 401 and goes black) and send the tab through a configured portal landing page to pick up a fresh token.",
   "license": "MIT",
   "author": "ShawThua",
