@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.1 — 2026-12-30
+
+Trusted-publishing validation release. No runtime or behaviour changes from
+0.1.0.
+
+- Publish through GitHub Actions OIDC with provenance, validating the npm
+  Trusted Publisher configuration (repository `ShawThua/dsh-reconnect-guard`,
+  workflow `release.yml`).
+
 ## 0.1.0 — 2026-12-30
 
 First public release.
