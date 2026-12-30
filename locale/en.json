@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Reconnect guard",
+    "description": "Watches the open DSH web page and, after the Host restarts and the page starts answering 401, sends the tab through a portal landing page that hands out a fresh launch token. It only probes — it never reads or stores the token — and it is inert until you configure one or more portal URLs (portalUrls) for this Host in the profile's cordis.patch.yml. Only DSH Web; a portal that answers ?go=1 is required.",
+    "detail": "docs/DETAIL.md"
+  }
+}

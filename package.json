@@ -1,0 +1,66 @@
+{
+  "name": "dsh-reconnect-guard",
+  "version": "0.1.0",
+  "description": "Detect a dead launch token after the DSH Host restarts (the page answers 401 and goes black) and send the tab through a configured portal landing page to pick up a fresh token.",
+  "license": "MIT",
+  "author": "ShawThua",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node test/client.test.mjs && node test/host.test.mjs",
+    "check": "node --check index.js && node --check client.js"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "web-ui",
+    "reconnect",
+    "session",
+    "token",
+    "guard",
+    "401"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShawThua/dsh-reconnect-guard.git"
+  },
+  "homepage": "https://github.com/ShawThua/dsh-reconnect-guard#readme",
+  "bugs": {
+    "url": "https://github.com/ShawThua/dsh-reconnect-guard/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

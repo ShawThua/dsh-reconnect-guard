@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "断线重连守护",
+    "description": "盯住已打开的 DSH 网页：宿主重启后页面开始 401 时，把标签页送到 portal 落地页换一份新的 launch token。它只做探测，不读取也不保存 token；在没有给这台宿主的 profile cordis.patch.yml 配好 portalUrls 之前，插件完全不动。仅支持 DSH Web，且需要一个响应 ?go=1 的 portal。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

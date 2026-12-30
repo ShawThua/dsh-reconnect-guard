@@ -1,0 +1,18 @@
+# Reconnect guard: the redirect behaviour lives in client.js; the Host half in
+# index.js only serves the evidence log (/dsh-reconnect-guard/events) and the
+# portal config (/dsh-reconnect-guard/config), so that a redirect that worked
+# can be proven after the fact instead of guessed.
+#
+# portalUrls is empty by default: with no entry the plugin is inert. To use it,
+# override the config of this row in your profile's cordis.patch.yml:
+#
+#   - id: reconnect-guard
+#     config:
+#       portalUrls:
+#         - 'https://your-host.example.ts.net:9443/?go=1'
+#         - 'http://127.0.0.1:8444/?go=1'
+- insert:
+    - id: reconnect-guard
+      name: 'dsh-reconnect-guard'
+      config:
+        portalUrls: []
